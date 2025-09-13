@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convite - Aniversário Jorginho</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      color: #333;
+      background: url("fundo.jpg") no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    .overlay {
+      background: rgba(255,255,255,0.85);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    video {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 15px;
+      margin-bottom: 20px;
+    }
+
+    .title-img {
+      max-width: 450px;
+      width: 100%;
+      margin: 20px auto;
+      animation: zoomIn 1.5s ease;
+    }
+
+    @keyframes zoomIn {
+      from { transform: scale(0.7); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    h2 {
+      font-size: 22px;
+      color: #27ae60;
+      margin-bottom: 15px;
+    }
+
+    .details {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin: 20px 0;
+    }
+
+    .btn {
+      background: #27ae60;
+      color: white;
+      padding: 12px 18px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #219150;
+    }
+
+    .gifts {
+      background: #fdf2e9;
+      padding: 20px;
+      border-radius: 15px;
+      max-width: 500px;
+      margin: 20px auto;
+      text-align: left;
+    }
+
+    .gift-item {
+      background: #fff;
+      border: 1px solid #ddd;
+      padding: 12px;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+
+    .gift-item span {
+      font-size: 22px;
+      margin-right: 8px;
+    }
+
+    .footer {
+      font-size: 14px;
+      color: #555;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Música de fundo -->
+  <audio id="bg-music" autoplay loop>
+    <source src="AUDIO.mp3" type="audio/mp3">
+    Seu navegador não suporta áudio.
+  </audio>
+
+  <div class="overlay">
+    <!-- Vídeo automático -->
+    <video autoplay loop muted playsinline>
+      <source src="VIDEO.mp4" type="video/mp4">
+      Seu navegador não suporta vídeos.
+    </video>
+
+    <!-- Imagem do título -->
+    <img src="titulo convite.png" alt="Jorginho faz 1 ano" class="title-img">
+
+    <h2>Você é nosso convidado especial!</h2>
+
+    <div class="details">
+      📅 <b>Data:</b> 27 de setembro (sábado)<br>
+      ⏰ <b>Hora:</b> 18:30 hrs<br>
+      📍 <b>Local:</b> Manacapuru - AM
+    </div>
+
+    <!-- Botões interativos -->
+    <div class="buttons">
+      <a class="btn" href="https://maps.app.goo.gl/Pwk6LaqRK3g1TcGq6" target="_blank">📍 Ver Localização</a>
+      <a class="btn" href="https://wa.me/5592992416853?text=Confirmo+minha+presença+no+aniversário+do+Jorginho!" target="_blank">✅ Confirmar Presença</a>
+    </div>
+
+    <!-- Sugestões de presentes -->
+    <div class="gifts">
+      <h3>🎁 Sugestão de Presentes</h3>
+      <div class="gift-item"><span>👕</span>Roupas TM 2/3 anos</div>
+      <div class="gift-item"><span>🧩</span>Brinquedos educativos</div>
+      <div class="gift-item"><span>🍼</span>Kit bebê linha perfumaria (Natura, Boti, Eudora, Buba, Ciclo Mini, Granado)</div>
+    </div>
+
+    <div class="footer">
+      Esperamos você para comemorar juntos! 💖
+    </div>
+  </div>
+
+  <!-- Script para garantir que a música toque -->
+  <script>
+    document.addEventListener("click", () => {
+      const audio = document.getElementById("bg-music");
+      audio.muted = false;
+      audio.play();
+    });
+  </script>
+</body>
+</html>
